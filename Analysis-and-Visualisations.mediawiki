@@ -1,0 +1,5 @@
+Methodology 
+Conclusion
+
+Sentiment analysis with Python around YouTube comments
+https://www.datacamp.com/community/tutorials/simplifying-sentiment-analysis-python 
